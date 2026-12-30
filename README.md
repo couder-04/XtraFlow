@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/banner.svg" width="100%" alt="XtraFlow: Signals that react to who is waiting" /></p>
+
 # XtraFlow
 
 **Adaptive pressure control cuts fuel about 8–17% vs fixed / Webster / actuated; fuel weighting adds about 0–2%.**
